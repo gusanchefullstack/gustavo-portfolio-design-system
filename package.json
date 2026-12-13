@@ -1,0 +1,10 @@
+{
+  "name": "gustavo-portfolio-design-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev": "vite", "build": "vite build", "preview": "vite preview", "verify": "tsc --noEmit && vite build"},
+  "dependencies": {"react": "19.2.4", "react-dom": "19.2.4", "simple-icons": "16.41.0", "simple-icons-legacy": "npm:simple-icons@11.15.0"},
+  "devDependencies": {"@tailwindcss/vite": "4.2.2", "@types/node": "22.19.17", "@types/react": "19.2.14", "@types/react-dom": "19.2.3", "@vitejs/plugin-react": "6.0.1", "tailwindcss": "4.2.2", "typescript": "5.9.3", "vite": "8.1.7"},
+  "packageManager": "pnpm@10.34.3"
+}
